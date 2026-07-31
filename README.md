@@ -1,36 +1,45 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Amit Verma — Founder Story Blog
+
+A mobile-first, responsive blog post website telling the full journey of **Amit Kumar Verma**, a 19-year-old BCA student who learned Android development, built 15+ apps, founded **Ranker On Developing Pvt. Ltd.** and earns **₹3–4 lakh/month**.
+
+Based on his interview on the **Satish K Videos** YouTube channel.
+
+## Tech Stack
+
+- Next.js 16 (App Router, Turbopack)
+- React 19
+- Tailwind CSS v4
+- TypeScript
+- lucide-react icons
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+npm run lint
+```
 
-## Learn More
+## Sections
 
-To learn more about Next.js, take a look at the following resources:
+- Hero with key stats
+- Embedded YouTube interview
+- Founder profile table
+- Full timeline (Class 10 → Company founder)
+- Incremental skill-building stack
+- Step-by-step journey + achievements
+- Principles & lessons
+- Income breakdown & quotes
+- FAQ accordion
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Deploy
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Push to GitHub and import at [vercel.com/new](https://vercel.com/new), or run `vercel --prod`.
